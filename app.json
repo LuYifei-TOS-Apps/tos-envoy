@@ -1,0 +1,26 @@
+{
+  "id": "envoy",
+  "recipe": "envoy-v1",
+  "version": "1.40.2.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-envoy#readme",
+  "official": "https://www.envoyproxy.io/",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Envoy",
+      "auth": "Envoy contributors",
+      "descript": "Run the Envoy HTTP proxy with configurable routes and upstream services.",
+      "important": "Starts with a local health route on port 19520. Configure your own routes for proxying.",
+      "release_note": "Initial Envoy package for TOS."
+    },
+    "zh-cn": {
+      "name": "Envoy",
+      "auth": "Envoy 贡献者",
+      "descript": "运行 Envoy HTTP 代理，配置路由与后端服务。",
+      "important": "默认在 NAS 本机回环端口 19520 提供健康路由。代理流量前请配置实际路由。",
+      "release_note": "Envoy 首次发布 TOS 版本。"
+    }
+  }
+}
